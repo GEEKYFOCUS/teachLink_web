@@ -1,6 +1,6 @@
 import { Course, Lesson, UserProgress, OfflineContent, LearningSession } from '../types/mobile';
 
-const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'Actual api end point';
+const API_BASE_URL = '/api';
 
 export interface ApiResponse<T> {
   data: T;
